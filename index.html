@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Search App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-film"></i>
+            <span>CinemaScope</span>
+        </div>
+        <form id="form">
+            <input type="text" id="search" placeholder="Search for a movie...">
+        </form>
+    </header>
+
+    <div id="loader" class="loader hidden"></div>
+
+    <main id="main">
+    </main>
+
+   <div id="modal" class="modal hidden">
+    <div class="modal-content">
+        <span id="close-modal" class="close-btn">&times;</span>
+        <div id="modal-details"></div>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
